@@ -2,7 +2,7 @@
 
 > An interactive **Power BI** dashboard that turns a raw restaurant waitlist export into clear booking, guest and waiting-time KPIs across 4 branches.
 
-![Power BI dashboard](images/dashboard_overview.png)
+![Power BI Dashboard](Image/dashboard_overview.png)
 
 ---
 
