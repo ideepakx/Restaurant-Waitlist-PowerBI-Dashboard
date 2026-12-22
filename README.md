@@ -20,8 +20,8 @@ A restaurant group with four branches uses a queue-management app (guests join t
 | Status values | completed, No Show, Walk In, cancelled |
 | Booking sources | whatsapp, web_without_number, web_with_number |
 
-Published file: [`data/restaurant_waitlist_raw_data.csv`](data/restaurant_waitlist_raw_data.csv) (customer names removed).
-Column meanings and known quality issues: [`data/data_dictionary.md`](data/data_dictionary.md).
+Published file: [`data/restaurant_waitlist_raw_data.csv`](Data/restaurant_waitlist_raw_data.csv) (customer names removed).
+Column meanings and known quality issues: [`Data/data_dictionary.md`](data/data_dictionary.md).
 
 ## KPIs delivered
 | KPI | Visual | Value |
