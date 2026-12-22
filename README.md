@@ -51,7 +51,7 @@ Slicers: **Restaurant name**, **Booking source**, **Status**.
 | 4 – Bookings by restaurant | Column chart |
 
 ## Tools
-Power BI Desktop · Power Query · Microsoft Excel · Python (pandas, validation only)
+Power BI Desktop · Power Query · Microsoft Excel
 
 ## Repository structure
 ```
