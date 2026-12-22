@@ -41,7 +41,6 @@ Slicers: **Restaurant name**, **Booking source**, **Status**.
 3. **Clean in Power Query** – set correct data types for dates, times and timestamps; handle blank values in completed/assigned fields; remove unused or duplicate columns; standardise status and source values.
 4. **Model** – one table with a calculated average waiting time.
 5. **Visualise** – cards, line, pie and column charts, plus slicers, over 4 report pages.
-6. **Validate** – recompute the KPIs from the CSV with [`scripts/validate_kpis.py`](scripts/validate_kpis.py) and compare with the dashboard.
 
 ## Dashboard pages
 | Page | Content |
@@ -56,19 +55,17 @@ Power BI Desktop · Power Query · Microsoft Excel · Python (pandas, validation
 
 ## Repository structure
 ```
-├── README.md
-├── data/
+
+├── Data/
 │   ├── restaurant_waitlist_raw_data.csv
 │   └── data_dictionary.md
-├── scripts/validate_kpis.py
-├── requirements.txt
-├── images/dashboard_overview.png
-└── powerbi/               # Restaurant_Waitlist_Dashboard.pbix
+├── Images/dashboard_overview.png
+└── PowerBI/ # Restaurant_Waitlist_Dashboard.pbix
+├── README.md
 ```
 
 ## How to run
-- **Dashboard:** open `powerbi/Restaurant_Waitlist_Dashboard.pbix` in Power BI Desktop. If asked, point the source to `data/restaurant_waitlist_raw_data.csv`.
-- **Check the numbers:** `pip install -r requirements.txt` then `python scripts/validate_kpis.py`.
+- **Dashboard:** open `PowerBI/Restaurant_Waitlist_Dashboard.pbix` in Power BI Desktop. If asked, point the source to `Data/restaurant_waitlist_raw_data.csv`.
 
 ## Author
 **Deepak Kumar** · [LinkedIn](https://www.linkedin.com/in/ideepakxkr/)
